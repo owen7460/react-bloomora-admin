@@ -6,7 +6,7 @@ import { useAppSelector } from "@/store/hooks";
 import TotalStockCard from "@/components/Dashboard/TotalStockCard";
 import NewsSearchCard from "@/components/Dashboard/NewsSearchCard";
 import UpcomingDeliveriesCard from "@/components/Dashboard/UpcomingDeliveriesCard";
-
+import StockHealthRateCard from "@/components/Dashboard/StockHealthRateCard";
 export default function Summary() {
   const email = useAppSelector((state) => state.auth.email);
   return (
@@ -27,7 +27,7 @@ export default function Summary() {
       <div className="max-w-[1920px] px-8 grid grid-cols-5 gap-8">
         <TotalStockCard />
         <UpcomingDeliveriesCard />
-        <TotalStockCard />
+        <StockHealthRateCard />
         <AnnouncementCard className="row-span-2" />
         <LowStockCard className="row-span-2" />
         <TotalStockCard />

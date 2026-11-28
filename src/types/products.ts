@@ -64,3 +64,9 @@ export interface DeleteProductResponse {
   message: string;
   data: Product;
 }
+
+export interface GetStockHealthRateResponse {
+  code: number;
+  message: string;
+  data: number;
+}
