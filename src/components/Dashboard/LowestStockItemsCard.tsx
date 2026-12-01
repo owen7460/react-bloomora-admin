@@ -88,7 +88,7 @@ export default function LowestStockItemsCard() {
             </div>
             <div className="flex flex-row justify-between gap-2">
               <p className="text-sm text-zinc-600">Low Stock Threshold:</p>
-              <p className="text-sm text-zinc-600">
+              <p className="text-sm text-zinc-600 tabular-nums text-right">
                 {item.low_stock_threshold}
               </p>
             </div>

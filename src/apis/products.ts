@@ -8,6 +8,7 @@ import type {
   DeleteProductResponse,
   GetProductResponse,
   GetStockHealthRateResponse,
+  GetInventoryValueResponse,
 } from "@/types/products";
 import type { TotalStock } from "@/types/totalStock";
 const getProduct = async (id: number): Promise<GetProductResponse> => {
@@ -69,6 +70,13 @@ const getLowestStockItem = async (
   return res.data;
 };
 
+const getInventoryValue = async (): Promise<GetInventoryValueResponse> => {
+  const res = await http.get<GetInventoryValueResponse>(
+    `/products/inventory-value`,
+  );
+  return res.data;
+};
+
 export {
   getProduct,
   getProducts,
@@ -78,4 +86,5 @@ export {
   getTotalStock,
   getStockHealthRate,
   getLowestStockItem,
+  getInventoryValue,
 };

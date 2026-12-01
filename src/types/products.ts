@@ -70,3 +70,9 @@ export interface GetStockHealthRateResponse {
   message: string;
   data: number;
 }
+
+export interface GetInventoryValueResponse {
+  code: number;
+  message: string;
+  data: number;
+}
