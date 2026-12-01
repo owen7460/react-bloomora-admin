@@ -60,6 +60,15 @@ const getStockHealthRate = async (): Promise<GetStockHealthRateResponse> => {
   return res.data;
 };
 
+const getLowestStockItem = async (
+  limit: number,
+): Promise<GetProductsResponse> => {
+  const res = await http.get<GetProductsResponse>(
+    `/products/lowest-stock-items?limit=${limit}`,
+  );
+  return res.data;
+};
+
 export {
   getProduct,
   getProducts,
@@ -68,4 +77,5 @@ export {
   deleteProduct,
   getTotalStock,
   getStockHealthRate,
+  getLowestStockItem,
 };

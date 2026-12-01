@@ -7,6 +7,8 @@ import TotalStockCard from "@/components/Dashboard/TotalStockCard";
 import NewsSearchCard from "@/components/Dashboard/NewsSearchCard";
 import UpcomingDeliveriesCard from "@/components/Dashboard/UpcomingDeliveriesCard";
 import StockHealthRateCard from "@/components/Dashboard/StockHealthRateCard";
+import LowestStockItemsCard from "@/components/Dashboard/LowestStockItemsCard";
+
 export default function Summary() {
   const email = useAppSelector((state) => state.auth.email);
   return (
@@ -30,7 +32,7 @@ export default function Summary() {
         <StockHealthRateCard />
         <AnnouncementCard className="row-span-2" />
         <LowStockCard className="row-span-2" />
-        <TotalStockCard />
+        <LowestStockItemsCard />
         <TotalStockCard />
         <TotalStockCard />
         <NewsSearchCard className="col-span-2 row-span-2" />
