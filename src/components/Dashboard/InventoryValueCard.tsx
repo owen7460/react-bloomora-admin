@@ -73,9 +73,9 @@ export default function InventoryValueCard() {
   }
 
   return (
-    <div className="bg-white/25 backdrop-blur-sm border border-white/30 shadow-lg rounded-lg p-8">
+    <div className="@container bg-white/25 backdrop-blur-sm border border-white/30 shadow-lg rounded-lg p-8">
       <h2 className="text-2xl font-bold text-primary">Inventory Value</h2>
-      <p className="text-6xl text-green-600 pt-4">
+      <p className="text-[clamp(1.75rem,17cqi,3.75rem)] leading-none tabular-nums whitespace-nowrap text-green-600 pt-4">
         {inventoryValue?.toLocaleString("en-CA", {
           style: "currency",
           currency: "CAD",
