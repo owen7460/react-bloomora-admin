@@ -90,7 +90,9 @@ export default function AINewsSearchCard({
       {news.length > 0 ? (
         news.map((news) => (
           <div key={news.id} className="mb-4">
-            <h2 className="text-lg font-bold truncate">{news.title}</h2>
+            <h2 className="text-lg font-bold text-zinc-800 truncate">
+              {news.title}
+            </h2>
             <p className="text-sm text-zinc-800 pb-2">
               {new Date(news.published_date).toLocaleDateString("en-US", {
                 weekday: "long",
