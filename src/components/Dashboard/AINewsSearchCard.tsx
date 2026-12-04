@@ -4,7 +4,7 @@ import type { News } from "@/types/news";
 import { cn } from "@/lib/utils";
 import { Marker, MarkerContent, MarkerIcon } from "@/components/ui/marker";
 import { Spinner } from "@/components/ui/spinner";
-
+import { Newspaper } from "lucide-react";
 function ShimmerCard() {
   return (
     <div className="grid flex-1 min-h-0 w-full place-items-center">
@@ -81,9 +81,12 @@ export default function AINewsSearchCard({
         className,
       )}
     >
-      <h2 className="text-primary text-xl font-bold pb-2">
-        Floral Industry News 📰
-      </h2>
+      <div className="flex items-center gap-2">
+        <h2 className="text-primary text-xl font-bold pb-2">
+          Floral Industry News
+        </h2>
+        <Newspaper className="w-6 h-6 text-primary self-start stroke-1" />
+      </div>
       <p className="text-sm text-zinc-800 pb-4">
         AI-powered news search via Tavily.
       </p>
