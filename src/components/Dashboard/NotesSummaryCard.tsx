@@ -75,7 +75,7 @@ export default function NotesSummaryCard() {
   }
 
   return (
-    <div className="bg-white/25 backdrop-blur-sm border border-white/30 shadow-lg rounded-lg p-8">
+    <div className="bg-white/50 backdrop-blur-md border border-white/30 shadow-2xl rounded-lg p-8">
       <div className="flex items-center gap-2 mb-1">
         <h2 className="text-2xl font-bold text-primary">Notes</h2>
         <FilePenLine className="text-primary h-5 w-5 stroke-1 self-center" />
