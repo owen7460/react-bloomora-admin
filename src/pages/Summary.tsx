@@ -4,7 +4,7 @@ import LowStockCard from "@/components/LowStockCard";
 import UpcomingEventsCard from "@/components/UpcomingEventsCard";
 import { useAppSelector } from "@/store/hooks";
 import TotalStockCard from "@/components/Dashboard/TotalStockCard";
-import NewsSearchCard from "@/components/Dashboard/NewsSearchCard";
+import AINewsSearchCard from "@/components/Dashboard/AISearchNewsCard";
 import UpcomingDeliveriesCard from "@/components/Dashboard/UpcomingDeliveriesCard";
 import StockHealthRateCard from "@/components/Dashboard/StockHealthRateCard";
 import LowestStockItemsCard from "@/components/Dashboard/LowestStockItemsCard";
@@ -37,7 +37,7 @@ export default function Summary() {
         <LowestStockItemsCard />
         <NotesSummaryCard />
         <InventoryValueCard />
-        <NewsSearchCard className="col-span-2 row-span-2" />
+        <AINewsSearchCard className="col-span-2 row-span-2" />
         <AgentSuggestionCard className="col-span-2 row-span-2" />
         <UpcomingEventsCard className="row-span-2" />
       </div>
