@@ -4,7 +4,7 @@ import LowStockCard from "@/components/LowStockCard";
 import UpcomingEventsCard from "@/components/UpcomingEventsCard";
 import { useAppSelector } from "@/store/hooks";
 import TotalStockCard from "@/components/Dashboard/TotalStockCard";
-import AINewsSearchCard from "@/components/Dashboard/AISearchNewsCard";
+import AINewsSearchCard from "@/components/Dashboard/AINewsSearchCard";
 import UpcomingDeliveriesCard from "@/components/Dashboard/UpcomingDeliveriesCard";
 import StockHealthRateCard from "@/components/Dashboard/StockHealthRateCard";
 import LowestStockItemsCard from "@/components/Dashboard/LowestStockItemsCard";
