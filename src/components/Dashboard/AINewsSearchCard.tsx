@@ -85,7 +85,7 @@ export default function AINewsSearchCard({
         <h2 className="text-primary text-xl font-bold pb-2">
           Floral Industry News
         </h2>
-        <Newspaper className="w-6 h-6 text-primary self-start stroke-1" />
+        <Newspaper className="text-primary self-start stroke-1" />
       </div>
       <p className="text-sm text-zinc-800 pb-4">
         AI-powered news search via Tavily.
