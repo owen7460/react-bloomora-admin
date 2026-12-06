@@ -58,7 +58,9 @@ export default function AINewsSearchCard({
       <div className="flex flex-col bg-white/25 h-full backdrop-blur-sm border border-white/30 shadow-lg rounded-lg p-8">
         <h2 className="text-2xl font-bold text-primary">AI Search News</h2>
         <ShimmerCard />
-        <span className="text-sm text-zinc-600">Loading the news...</span>
+        <span className="text-sm text-zinc-600">
+          Your latest news is on its way...
+        </span>
       </div>
     );
   }
